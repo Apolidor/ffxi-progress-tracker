@@ -5,6 +5,7 @@ const ROUTINE_CATEGORIES = {
     tasks: [
       { id: "gobbie_mystery_box", name: "Gobbie Mystery Box", url: "https://www.bg-wiki.com/ffxi/Gobbie_Mystery_Box" },
       { id: "mog_garden", name: "Mog Garden", url: "https://www.bg-wiki.com/ffxi/Mog_Garden" },
+      { id: "odyssey", name: "Odyssey", url: "https://www.bg-wiki.com/ffxi/Category:Odyssey" },
       { id: "sortie", name: "Sortie", url: "https://www.bg-wiki.com/ffxi/Sortie" },
       { id: "omen", name: "Omen", url: "https://www.bg-wiki.com/ffxi/Omen" },
       { id: "dynamis_divergence_shared", name: "Dynamis-Divergence Shared", url: "https://www.bg-wiki.com/ffxi/Dynamis_-_Divergence" },
