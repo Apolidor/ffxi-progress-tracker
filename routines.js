@@ -18,7 +18,8 @@ const ROUTINE_CATEGORIES = {
     tasks: [
       { id: "temenos", name: "Temenos", url: "https://www.bg-wiki.com/ffxi/Temenos" },
       { id: "apollyon", name: "Apollyon", url: "https://www.bg-wiki.com/ffxi/Apollyon" },
-      { id: "sparks_exchange", name: "Sparks-Tausch", url: "https://www.bg-wiki.com/ffxi/Records_of_Eminence" },
+      { id: "sparks_exchange", name: "Sparks-Tausch (Acheron Shield)", url: "https://www.bg-wiki.com/ffxi/Records_of_Eminence" },
+      { id: "accolades_exchange", name: "Accolades-Tausch (Prize Powder)", url: "https://www.bg-wiki.com/ffxi/Records_of_Eminence" },
       { id: "ambuscade_weekly", name: "Ambuscade – Weekly RoE", url: "https://www.bg-wiki.com/ffxi/Category:Ambuscade" }
     ]
   },
